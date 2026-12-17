@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://blair-demo-sites.vercel.app/lopez-irrigation/sitemap.xml
